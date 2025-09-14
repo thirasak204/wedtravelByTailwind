@@ -1,0 +1,273 @@
+---
+import "../styles/global.css";
+import Destinations from "../components/Destinations.astro";
+---
+
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="viewport" content="width=device-width" />
+		<meta name="generator" content={Astro.generator} />
+		<title>Jadoo</title>
+	</head>
+	<body>
+		<section>
+			<div class="container m-auto mt-6 p-4  bg-white ">
+				<div class="flex justify-between items-center px-10">
+					<img src="https://placehold.co/150x45" alt="logo">
+					<ul class="flex gap-6 items-center">
+						<li><a href="#">Desitnations</a></li>
+						<li><a href="">Hotels</a></li>
+						<li><a href="">Flights</a></li>
+						<li><a href="">Bookings</a></li>
+						<li><a href="">Login</a></li>
+						<li><button class="border-2 border-b-black rounded-lg px-4 py-2">Sign up</button></li>
+						<li>EN</li>
+					</ul>
+				</div>
+			</div>
+		</slot>
+		</section>
+
+		<section>
+			<div class="container m-auto ">
+				<div class="flex justify-between z-1">
+					<section class="mt-20 pl-14 pr-10 w-2/3">
+						<h1 class="text-2xl font-bold text-red-400 ">
+							Best Destinations around the world
+						</h1>
+						<h1 class="text-7xl font-bold mt-6">
+							Travel, enjoy and live a newand full life
+						</h1>
+						<p class="mt-6 text-lg">Built Wicket longer admire do barton vanity itself do in it. Preferred to sportsmen it engrossed listening. Park gate sell they west hard for the.</p>
+						<div class="flex items-center gap-2">
+							<button class="mt-6 mr-4 p-4 bg-yellow-400 text-white rounded-lg">Find out more</button>
+							<div class="mt-5 flex items-center">
+								<button class="text-red-400 rounded-full">
+									<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48"><defs><mask id="SVGu4ff0bvt"><g fill="none" stroke-linejoin="round" stroke-width="4"><path fill="#fff" stroke="#fff" d="M24 44c11.046 0 20-8.954 20-20S35.046 4 24 4S4 12.954 4 24s8.954 20 20 20Z"/><path fill="#000" stroke="#000" d="M20 24v-6.928l6 3.464L32 24l-6 3.464l-6 3.464z"/></g></mask></defs><path fill="currentColor" d="M0 0h48v48H0z" mask="url(#SVGu4ff0bvt)"/></svg>
+								</button>
+								<span class="ml-2 text-black">Play Demo</span>
+							</div>
+						</div>
+					</section>
+					<aside class="z-0">
+						<img class="mt-10" src="https://placehold.co/765x665" alt="main image">
+					</aside>
+				</div>
+			</div>
+		</section>
+
+		<section class="mt-30">
+			<div class="container">
+				<div class="text-center">
+					<span class="text-gray-500 text-xl font-bold">CATEGORY</span>
+					<h2 class="text-5xl font-bold mt-4">We Offer Best Services</h2>
+				</div>
+				<div class="flex justify-between mt-16 px-10">
+					<div class="flex flex-col items-center text-center px-4">
+						<img src="https://placehold.co/60x60" alt="Calculated Weather Icon">
+						<h3 class="font-bold my-3">Calculated Weather </h3>
+						<p>Built Wicket longer admire do barton vanity itself do in it.</p>
+					</div>
+					<div class="flex flex-col items-center text-center px-4">
+						<img src="https://placehold.co/60x60" alt="Best Flights Icon">
+						<h3 class="font-bold my-3">Best Flights</h3>
+						<p>Engrossed listening. Park gate sell they west hard for the.</p>
+					</div>
+					<div class="flex flex-col items-center text-center px-4">
+						<img src="https://placehold.co/60x60" alt="Local Events Icon">
+						<h3 class="font-bold my-3">Local Events</h3>
+						<p>Barton vanity itself do in it. Preferd to men it engrossed listening. </p>
+					</div>
+					<div class="flex flex-col items-center text-center px-4">
+						<img src="https://placehold.co/60x60" alt="Customization Icon">
+						<h3 class="font-bold my-3">Customization</h3>
+						<p>We deliver outsourced aviation services formilitary customers</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section>
+			<div class="container m-auto mt-20 p-4">
+				<div>
+				<div class="text-center">
+					<span class="text-gray-500 text-xl font-bold">Top Selling</span>
+					<h2 class="text-5xl font-bold mt-4">Top Destinations</h2>
+				</div>
+
+				<div class="flex flex-wrap justify-between mt-16 px-10">
+					<Destinations img="https://placehold.co/350x450" name="Rome, Italy" price="5,42k" day="10 Days Trip" />
+					<Destinations img="https://placehold.co/350x450" name="London, UK" price="4.2k" day="12 Days Trip" />
+					<Destinations img="https://placehold.co/350x450" name="Full Europe" price="15k" day="28 Days Trip" />
+				</div>
+			</div>
+
+			</div>
+		</section>
+
+		<section class="mt-44 mb-20">
+			<div class="container m-auto">
+				<div class="flex justify-between items-center">
+					<div class="px-20 w-1/2">
+						<span class="text-gray-500 text-xl font-bold">Easy and Fast</span>
+						<h2 class="text-5xl font-bold mt-4">Book your next trip in 3 easy steps</h2>
+						<div class="mt-6 flex items-center gap-3 w-6/7">
+							<img src="https://placehold.co/70x70" alt="">
+							<div class="mt-6">
+								<h4 class="font-bold">Choose Destination</h4>
+								<p class="text-lg">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt </p>
+							</div>
+						</div>
+						<div class="mt-6 flex items-center gap-3 w-6/7">
+							<img src="https://placehold.co/70x70" alt="">
+							<div class="mt-6">
+								<h4 class="font-bold">Make Payment</h4>
+								<p class="text-lg">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt </p>
+							</div>
+						</div>
+						<div class="mt-6 flex items-center gap-3 w-6/7">
+							<img src="https://placehold.co/70x70" alt="">
+							<div class="mt-6">
+								<h4 class="font-bold">Reach Airport on Selected Date</h4>
+								<p class="text-lg">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt </p>
+							</div>
+						</div>
+					</div>
+					<aside>
+						<div class="mr-50 shadow-neutral-800 shadow-lg rounded-3xl p-4">
+							<img class="rounded-3xl" src="https://placehold.co/321x161" alt="#">
+							<h5 class="font-bold mt-4">Trip To Greece</h5>
+							<div class="flex divide-x mt-1 text-gray-400">
+								<p class="pr-1">14-29 June</p>
+								<p class="pl-1">by Robbin Joseph</p>
+							</div>
+							<ul class="flex gap-4 mt-4 text-gray-400">
+								<li><a href="">
+										<svg class="hover:text-green-500" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" d="M17 8C8 10 5.9 16.17 3.82 21.34l1.89.66l.95-2.3c.48.17.98.3 1.34.3C19 20 22 3 22 3c-1 2-8 2.25-13 3.25S2 11.5 2 13.5s1.75 3.75 1.75 3.75C7 8 17 8 17 8"/></svg>
+									</a>
+								</li>
+								<li><a href="#">
+										<svg class="hover:text-blue-500"  xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" d="m15 21l-6-2.1l-4.65 1.8q-.5.2-.925-.112T3 19.75v-14q0-.325.188-.575T3.7 4.8L9 3l6 2.1l4.65-1.8q.5-.2.925.113T21 4.25v14q0 .325-.187.575t-.513.375zm-1-2.45V6.85l-4-1.4v11.7z"/></svg>
+									</a>
+								</li>
+										<svg class="hover:text-red-500" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" d="M20.04 2.323c1.016-.355 1.992.621 1.637 1.637l-5.925 16.93c-.385 1.098-1.915 1.16-2.387.097l-2.859-6.432l4.024-4.025a.75.75 0 0 0-1.06-1.06l-4.025 4.024l-6.432-2.859c-1.063-.473-1-2.002.097-2.387z"/></svg>
+									</a>
+								</li>
+							</ul>
+							<div class="flex items-center gap-2 mt-4 text-gray-400">
+								<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 256 256"><path fill="currentColor" d="M240 210h-18V96a14 14 0 0 0-14-14h-66V32a14 14 0 0 0-21.77-11.64l-80 53.33A14 14 0 0 0 34 85.34V210H16a6 6 0 0 0 0 12h224a6 6 0 0 0 0-12M208 94a2 2 0 0 1 2 2v114h-68V94ZM46 85.34a2 2 0 0 1 .89-1.66l80-53.34A2 2 0 0 1 130 32v178H46ZM110 112v16a6 6 0 0 1-12 0v-16a6 6 0 0 1 12 0m-32 0v16a6 6 0 0 1-12 0v-16a6 6 0 0 1 12 0m0 56v16a6 6 0 0 1-12 0v-16a6 6 0 0 1 12 0m32 0v16a6 6 0 0 1-12 0v-16a6 6 0 0 1 12 0"/></svg>
+								<p>24 people going</p>
+								<svg class="ml-34 fill-white hover:fill-red-500" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.071 13.142L13.414 18.8a2 2 0 0 1-2.828 0l-5.657-5.657A5 5 0 1 1 12 6.072a5 5 0 0 1 7.071 7.07"/></svg>
+							</div>
+						</div>
+					</aside>
+				</div>
+			</div>
+		</section>
+
+		<section class="my-20">
+			<div class="container m-auto pl-20">
+				<div class="flex gap-40 items-center ">
+					<div>
+						<h5 class="font-bold text-gray-500">Testimonials</h5>
+						<h1 class="text-5xl text-black font-bold">What people say about Us.</h1>
+					</div>
+					<aside>
+						<div class="mr-50 shadow-neutral-800 shadow-lg rounded-3xl p-10">
+							<img class="mt-10" src="https://placehold.co/70x70" alt="testimonial image">
+							<p class="w-3/4 mt-6">“On the Windows talking painted pasture yet its express parties use. Sure last upon he same as knew next. Of believed or diverted no.”</p>
+							<h4 class="font-bold mt-6">John Doe</h4>
+							<p class="text-gray-400">CEO, Random Company</p>
+						</div>
+					</aside>
+				</div>
+			</div>
+		</section>
+
+		<section>
+			<div class="container m-auto mb-20">
+				<div class="text-center">
+					<span class="text-gray-500 text-xl font-bold">Partners</span>
+					<h2 class="text-5xl font-bold mt-4">Our Partners</h2>
+				</div>
+				<div class="flex flex-wrap justify-between gap-4 mt-16 px-10">
+					<img src="https://placehold.co/150x50" alt="partner 1">
+					<img src="https://placehold.co/150x50" alt="partner 2">
+					<img src="https://placehold.co/150x50" alt="partner 3">
+					<img src="https://placehold.co/150x50" alt="partner 4">
+					<img src="https://placehold.co/150x50" alt="partner 5">
+				</div>
+			</div>
+		</section>
+
+		<section class="mb-20">
+			<div class="container m-auto p-4 bg-zinc-300 rounded-3xl text-red-400 bg-no-repeat bg-cover" 
+			style="background-image: url(https://img.freepik.com/premium-vector/white-bg_1318093-13247.jpg?semt=ais_hybrid&w=740&q=80);">
+				<div class="text-center py-20">
+					<h2 class="text-4xl font-bold px-40 ">Subscribe to get information, latest news and other interesting offers about Jadoo</h2>
+					<div class="flex justify-center items-center gap-4 mt-20">
+						<input class="p-4 rounded-3xl w-1/2 bg-white text-black border border-black " type="text" placeholder="Your Email">
+						<button class="bg-red-400 p-4 rounded-3xl text-white hover:-translate-y-1 hover:scale-110 transition ease-in-out delay-150">Subscribe</button>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<footer class="mt-30">
+			<div class="container m-auto px-8">
+				<div class="flex justify-between items-start">
+					<div >
+						<img src="https://placehold.co/120x40" alt="logo">
+						<p class=" mt-6 text-gray-400">Booking your trip made easy and fun.</p>	
+					</div>
+					<div class="flex gap-40">
+						<div>
+							<h4 class="font-bold mb-6">Company</h4>
+							<ul class="text-gray-400">
+								<li class="mb-4"><a href="#">About</a></li>
+								<li class="mb-4"><a href="#">Careers</a></li>
+								<li class="mb-4"><a href="#">Mobile</a></li>
+							</ul>
+						</div>
+						<div>
+							<h4 class="font-bold mb-6">Contact</h4>
+							<ul class="text-gray-400">
+								<li class="mb-4"><a href="#">Help/FAQ</a></li>
+								<li class="mb-4"><a href="#">Press</a></li>
+								<li class="mb-4"><a href="#">Affiliates</a></li>
+							</ul>
+						</div>
+						<div>
+							<h4 class="font-bold mb-6">More</h4>
+							<ul class="text-gray-400">
+								<li class="mb-4"><a href="#">Airlinefees</a></li>
+								<li class="mb-4"><a href="#">Airline</a></li>
+								<li class="mb-4"><a href="#">Low fare tips</a></li>
+							</ul>
+						</div>
+					</div>
+					<div class="flex flex-col items-center gap-6">
+						<ul class="flex gap-4">
+							<li><a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95"/></svg></a></li>
+							<li><a href="#"><svg class="fill-pink-400" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="1"><path stroke-linejoin="round" stroke-width="1.5" d="M2.5 12c0-4.478 0-6.718 1.391-8.109S7.521 2.5 12 2.5c4.478 0 6.718 0 8.109 1.391S21.5 7.521 21.5 12c0 4.478 0 6.718-1.391 8.109S16.479 21.5 12 21.5c-4.478 0-6.718 0-8.109-1.391S2.5 16.479 2.5 12Z"/><path stroke-width="1.5" d="M16.5 12a4.5 4.5 0 1 1-9 0a4.5 4.5 0 0 1 9 0Z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.508 6.5h-.01"/></g></svg></a></li>
+							<li><a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" d="m17.687 3.063l-4.996 5.711l-4.32-5.711H2.112l7.477 9.776l-7.086 8.099h3.034l5.469-6.25l4.78 6.25h6.102l-7.794-10.304l6.625-7.571zm-1.064 16.06L5.654 4.782h1.803l10.846 14.34z"/></svg></a></li>
+						</ul>
+						<p class="font-bold text-xl ">Discover our app</p>
+						<ul class="flex gap-4">
+							<li>
+								<img src="https://placehold.co/100x30" alt="#">
+							</li>
+							<li>
+								<img src="https://placehold.co/100x30" alt="#">
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+
+		</footer>
+
+	</body>
+</html>
